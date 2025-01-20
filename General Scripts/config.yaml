@@ -1,0 +1,10 @@
+# Data
+path: /Users/hirvapatel/Documents/Semester 6-2/Project /Test with droplets on cylindrical surface/data-3
+train: images/train  # train images (relative to 'path')
+val: images/train  # val images (relative to 'path')
+
+nc: 1
+
+# Classes
+names:
+  0: alpaca 
