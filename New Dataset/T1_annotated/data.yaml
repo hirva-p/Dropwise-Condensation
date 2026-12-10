@@ -1,0 +1,4 @@
+names:
+  0: drop
+path: .
+train: train.txt
