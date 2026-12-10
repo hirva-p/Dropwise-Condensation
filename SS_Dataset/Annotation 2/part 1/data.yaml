@@ -1,0 +1,5 @@
+names:
+  0: droplet
+  1: falling_droplet
+path: .
+train: train.txt
