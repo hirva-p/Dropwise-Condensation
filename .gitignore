@@ -1,3 +1,11 @@
 *.zip
 .DS_Store
-Validation Dataset/output_video.mp4
+Validation Dataset/output_video.mp4*.mp4
+*.MP4
+*.avi
+*.mov
+*.MOV
+*.mkv
+*.wmv
+*.m4v
+*.webm
