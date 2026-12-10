@@ -43,6 +43,8 @@ Each dataset is processed in the same four steps:
 
 **Tracking output.** Each row of `falling_droplet_tracks.csv` describes one falling droplet: start and end frames, fall distance, equivalent diameter, aspect ratio and velocity, all in pixels.
 
+Read [`CU_LIS_Dataset/README.md`](CU_LIS_Dataset/README.md) for more information.
+
 ## Repository layout
 
 | Folder | Contents |
