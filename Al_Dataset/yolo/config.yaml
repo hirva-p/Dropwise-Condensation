@@ -1,0 +1,11 @@
+# Data
+path: /Users/hirvapatel/Documents/Semester 6-2/Project Git/Dropwise-Condensation/Al_Dataset/yolo
+train: images/train  # train images (relative to 'path')
+val: images/train  # val images (relative to 'path')
+
+nc: 2
+
+# Classes
+names:
+  0: droplet
+  1: falling-droplet
